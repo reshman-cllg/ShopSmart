@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="refresh" content="0; url=/cgi-bin/shop.cgi?action=products">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products – ShopSmart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">
+        <span class="site-logo__name">ShopSmart</span>
+        <span class="site-logo__tagline">Search Smarter. Shop Better.</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="/cgi-bin/shop.cgi?action=products" class="active">Products</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="/cgi-bin/shop.cgi?action=cart" class="cart-link">
+          🛒 My Cart
+          <span class="badge-count" aria-label="items in cart">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top: var(--space-12); padding-bottom: var(--space-12);">
+    <div class="empty-state">
+      <div class="empty-state__icon">🛍️</div>
+      <h2 class="empty-state__title">Loading Products&hellip;</h2>
+      <p class="empty-state__text">You are being redirected to our full product catalogue. If this takes more than a moment:</p>
+      <a href="/cgi-bin/shop.cgi?action=products" class="btn btn-primary">Click here to continue</a>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-col">
+        <h3 class="footer-col__title">About ShopSmart</h3>
+        <p>ShopSmart is your one-stop destination for quality electronics; fashion; books; accessories; and home goods — all at prices that make sense.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col__title">Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=products">All Products</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=cart">My Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col__title">Contact</h3>
+        <div class="footer-contact-item">📧 <span>support@shopsmart.example.com</span></div>
+        <div class="footer-contact-item">📍 <span>123 Commerce Street, San Francisco, CA 94102</span></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2024 ShopSmart. All rights reserved.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+cgi-bin/shop.cgi
+tests/test_suite
+
+# Session cart files (keep the folder)
+data/carts/*.csv
+
+# Node
+node_modules/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+__MACOSX/
+.vscode/
+.idea/

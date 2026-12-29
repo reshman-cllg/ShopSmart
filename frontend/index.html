@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSmart – Search Smarter. Shop Better.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">
+        <span class="site-logo__name">ShopSmart</span>
+        <span class="site-logo__tagline">Search Smarter. Shop Better.</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="/cgi-bin/shop.cgi?action=products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="/cgi-bin/shop.cgi?action=cart" class="cart-link">
+          🛒 My Cart
+          <span class="badge-count" aria-label="items in cart">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1 class="hero__heading">Find What You Love.</h1>
+      <p class="hero__sub">Discover quality products at prices you'll love.</p>
+
+      <form class="search-bar" action="/cgi-bin/shop.cgi" method="GET" role="search" aria-label="Product search">
+        <input type="hidden" name="action" value="search">
+        <input type="text" name="q" placeholder="Search products, brands, categories…" aria-label="Search products">
+        <button type="submit">Search</button>
+      </form>
+
+      <a href="/cgi-bin/shop.cgi?action=products" class="hero__cta">
+        Explore Products &rarr;
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="padded" id="categories" style="background: var(--color-bg-secondary);">
+    <div class="container">
+      <h2 class="section-title">Shop by Category</h2>
+      <p class="section-sub">Browse our curated selection across top categories.</p>
+
+      <div class="category-grid">
+        <a href="/cgi-bin/shop.cgi?action=products&amp;category=Electronics" class="category-card">
+          <span class="category-card__icon" aria-hidden="true">💻</span>
+          <span class="category-card__name">Electronics</span>
+        </a>
+        <a href="/cgi-bin/shop.cgi?action=products&amp;category=Fashion" class="category-card">
+          <span class="category-card__icon" aria-hidden="true">👗</span>
+          <span class="category-card__name">Fashion</span>
+        </a>
+        <a href="/cgi-bin/shop.cgi?action=products&amp;category=Books" class="category-card">
+          <span class="category-card__icon" aria-hidden="true">📚</span>
+          <span class="category-card__name">Books</span>
+        </a>
+        <a href="/cgi-bin/shop.cgi?action=products&amp;category=Accessories" class="category-card">
+          <span class="category-card__icon" aria-hidden="true">⌚</span>
+          <span class="category-card__name">Accessories</span>
+        </a>
+        <a href="/cgi-bin/shop.cgi?action=products&amp;category=Home+%26+Living" class="category-card">
+          <span class="category-card__icon" aria-hidden="true">🏠</span>
+          <span class="category-card__name">Home &amp; Living</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <section class="padded">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <p class="section-sub">Hand-picked favourites just for you.</p>
+
+      <div class="product-grid">
+
+        <!-- Product 1: Sony WH-1000XM5 -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_1.jpg" alt="Sony WH-1000XM5 Wireless Headphones" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-electronics">Electronics</span>
+            </div>
+            <h3 class="product-card__name">Sony WH-1000XM5 Wireless Headphones</h3>
+            <div class="product-card__price">$349.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.8 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-value">4.8</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (45)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=1" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="1">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2: Samsung Galaxy S24 Ultra -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_2.jpg" alt="Samsung Galaxy S24 Ultra" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-electronics">Electronics</span>
+            </div>
+            <h3 class="product-card__name">Samsung Galaxy S24 Ultra 256GB</h3>
+            <div class="product-card__price">$1,299.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.9 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-value">4.9</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (120)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=2" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="2">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3: Levi's 501 Original Jeans -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_3.jpg" alt="Levi's 501 Original Fit Jeans" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-fashion">Fashion</span>
+            </div>
+            <h3 class="product-card__name">Levi's 501 Original Fit Jeans</h3>
+            <div class="product-card__price">$69.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.5 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-value">4.5</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (88)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=3" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="3">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4: Atomic Habits (Book) -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_4.jpg" alt="Atomic Habits by James Clear" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-books">Books</span>
+            </div>
+            <h3 class="product-card__name">Atomic Habits – James Clear</h3>
+            <div class="product-card__price">$16.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.9 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-value">4.9</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (200)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=4" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="4">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5: Apple Watch Series 9 -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_5.jpg" alt="Apple Watch Series 9 GPS" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-accessories">Accessories</span>
+            </div>
+            <h3 class="product-card__name">Apple Watch Series 9 GPS 45mm</h3>
+            <div class="product-card__price">$429.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.8 out of 5">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <span class="rating-value">4.8</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (63)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=5" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="5">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6: Dyson V15 Cordless Vacuum -->
+        <article class="product-card">
+          <div class="product-card__image">
+            <img src="../assets/images/product_6.jpg" alt="Dyson V15 Detect Cordless Vacuum" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category">
+              <span class="badge badge-home">Home &amp; Living</span>
+            </div>
+            <h3 class="product-card__name">Dyson V15 Detect Cordless Vacuum</h3>
+            <div class="product-card__price">$749.99</div>
+            <div class="product-card__rating">
+              <span class="stars" aria-label="Rating: 4.7 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+              <span class="rating-value">4.7</span>
+            </div>
+            <div class="product-card__stock stock-in">&#10003; In Stock (32)</div>
+            <div class="product-card__actions">
+              <a href="/cgi-bin/shop.cgi?action=details&amp;id=6" class="btn btn-secondary btn-sm">View Details</a>
+              <form action="/cgi-bin/shop.cgi" method="POST" style="flex:1;">
+                <input type="hidden" name="action" value="add_to_cart">
+                <input type="hidden" name="id" value="6">
+                <input type="hidden" name="qty" value="1">
+                <button type="submit" class="btn btn-primary btn-sm btn-block">Add to Cart</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /.product-grid -->
+
+      <div style="text-align:center; margin-top: var(--space-10);">
+        <a href="/cgi-bin/shop.cgi?action=products" class="btn btn-primary btn-lg">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-col">
+        <h3 class="footer-col__title">About ShopSmart</h3>
+        <p>ShopSmart is your one-stop destination for quality electronics; fashion; books; accessories; and home goods — all at prices that make sense. We believe smart shopping starts with smart search.</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col__title">Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=products">All Products</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=products&amp;category=Electronics">Electronics</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=products&amp;category=Fashion">Fashion</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=products&amp;category=Books">Books</a></li>
+          <li><a href="/cgi-bin/shop.cgi?action=cart">My Cart</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-col__title">Contact</h3>
+        <div class="footer-contact-item">📧 <span>support@shopsmart.example.com</span></div>
+        <div class="footer-contact-item">📍 <span>123 Commerce Street<br>San Francisco, CA 94102</span></div>
+        <div class="footer-contact-item">📞 <span>+1 (800) 555-0199</span></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2024 ShopSmart. All rights reserved.</span>
+      <span>Built with C CGI &amp; pure CSS.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
